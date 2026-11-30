@@ -1,3 +1,7 @@
+# ⚠️ Archive notice
+
+The community-wg has merged with the working sessions and you can now find content at https://github.com/graphql/working-sessions/
+
 # GraphQL Community Working Group
 
 This working group is a subcommittee of the
